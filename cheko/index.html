@@ -93,6 +93,11 @@
   .app .eyebrow{color:#7FD1A8}
   footer{margin-top:44px; text-align:center; color:var(--muted); font-size:13px}
   footer p{margin:6px 0}
+  .social{display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-bottom:12px}
+  .social a{text-decoration:none; font-weight:800; font-size:14px; color:var(--text); padding:10px 16px; border-radius:999px; background:var(--char2); border:1px solid var(--line)}
+  .social a:hover,.social a:focus-visible{border-color:var(--gold)}
+  .handle{font-size:15px; color:var(--text)}
+  .handle b{color:var(--gold)}
   /* route (sticky step nav) */
   .route{position:sticky; top:0; z-index:10; display:grid; grid-template-columns:repeat(4,1fr); gap:6px; margin:18px -16px 0; padding:10px 16px;
          background:rgba(21,24,29,.86); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
@@ -277,6 +282,12 @@
   </section>
 
   <footer>
+    <nav class="social" aria-label="Redes de Cheko">
+      <a href="https://www.instagram.com/soy.cheko/" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@soy.cheko" rel="noopener">TikTok</a>
+      <a href="https://www.youtube.com/@nochestranquilas-s2y" rel="noopener">YouTube</a>
+    </nav>
+    <p class="handle">Sígueme: <b>@soy.cheko</b></p>
     <p><svg class="star" aria-hidden="true" style="width:16px;height:16px;vertical-align:-2px"><use href="#star"/></svg> “El dinero ordenado compra tiempo. El tiempo ordenado compra libertad.”</p>
     <p>Algunos enlaces son de afiliado: si compras con ellos recibo una comisión, sin costo extra para ti.</p>
     <p>© 2026 Cheko · Hecho en México</p>
