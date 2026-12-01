@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cheko · Orden y calma para tu vida diaria</title>
+<meta name="description" content="Herramientas simples, hechas en México, para ordenar tu dinero, cuidar a tu mascota y crear momentos de calma en casa. Sin teoría infinita. Sin promesas mágicas.">
+<meta name="theme-color" content="#15181D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cheko · Orden y calma para tu vida diaria">
+<meta property="og:description" content="Ordena tu dinero en 30 días, cuida a tu mascota senior y crea momentos de calma en casa. Hecho en México.">
+<meta property="og:image" content="https://svdiaz1225.github.io/cheko/img/orden-financiero-portada.jpg">
+<meta property="og:url" content="https://svdiaz1225.github.io/cheko/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315181D'/%3E%3Cpath d='M32 6C33.5 24 40 30.5 58 32C40 33.5 33.5 40 32 58C30.5 40 24 33.5 6 32C24 30.5 30.5 24 32 6Z' fill='%23D4A64A'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --char:#15181D; --char2:#1E232A; --card:#232932; --line:rgba(255,255,255,.09);
+    --cream:#FAF8F4; --gold:#D4A64A; --teal:#3A9C80; --deep:#0E6B57; --mint:#E3EFEA;
+    --violet:#5B4BE0; --violet2:#241A6B; --rain:#2E4A62; --amber:#FFC94D;
+    --text:#F2F3F5; --muted:#A9B0B9; --ink:#1A1D21;
+    --r:22px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; color:var(--text); background:var(--char);
+    background-image:
+      radial-gradient(600px 420px at 10% 0%, rgba(58,156,128,.20), transparent 70%),
+      radial-gradient(520px 420px at 100% 55%, rgba(212,166,74,.10), transparent 70%);
+    background-attachment:fixed;
+    font-family:Inter, "Inter Variable", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height:1.5;
+  }
+  a{color:inherit}
+  .wrap{max-width:600px; margin:0 auto; padding:28px 16px 40px}
+  .star{display:inline-block; width:22px; height:22px; vertical-align:-4px}
+  header{text-align:center; padding:18px 0 8px}
+  .brand{display:inline-flex; align-items:center; gap:10px; padding:8px 18px; border:1px solid var(--line); border-radius:999px;
+         background:rgba(255,255,255,.04); font-weight:700; letter-spacing:.32em; font-size:13px}
+  h1{font-size:clamp(30px, 8vw, 42px); line-height:1.12; margin:22px 0 10px; font-weight:800; letter-spacing:-.01em}
+  h1 em{font-style:normal; color:var(--teal)}
+  .lead{color:var(--muted); margin:0 auto; max-width:30em; font-size:17px}
+  .motto{color:var(--gold); font-style:italic; font-weight:600; margin-top:10px; font-size:15px}
+  nav.chips{display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:22px 0 6px}
+  nav.chips a{text-decoration:none; font-weight:700; font-size:14px; padding:9px 14px; border-radius:999px; background:var(--char2);
+              border:1px solid var(--line)}
+  nav.chips a:hover,nav.chips a:focus-visible{border-color:var(--gold)}
+  section{margin-top:34px}
+  .eyebrow{font-size:12px; font-weight:800; letter-spacing:.22em; text-transform:uppercase; margin:0 0 10px}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:20px; overflow:hidden}
+  .product{display:grid; grid-template-columns:120px 1fr; gap:18px; align-items:start}
+  .product img.cover{width:120px; height:auto; border-radius:10px; box-shadow:0 14px 30px rgba(0,0,0,.45); display:block}
+  h2{font-size:24px; line-height:1.2; margin:0 0 6px; font-weight:800}
+  .sub{color:var(--muted); margin:0}
+  ul.list{list-style:none; padding:0; margin:16px 0 0; display:grid; gap:8px}
+  ul.list li{display:flex; gap:10px; align-items:flex-start; font-size:15.5px}
+  ul.list li span:first-child{flex:none; width:24px; text-align:center}
+  .meta{display:flex; flex-wrap:wrap; gap:6px; margin:14px 0 0}
+  .meta span{font-size:12.5px; font-weight:700; padding:5px 10px; border-radius:999px; background:rgba(255,255,255,.06); color:var(--muted)}
+  .btn{display:flex; justify-content:center; align-items:center; gap:8px; margin-top:18px; padding:16px 20px; border-radius:999px;
+       font-weight:800; font-size:17px; text-decoration:none; text-align:center; transition:transform .15s ease, filter .15s ease}
+  .btn:hover{transform:translateY(-1px); filter:brightness(1.07)}
+  .btn:focus-visible{outline:3px solid var(--gold); outline-offset:3px}
+  .btn.teal{background:var(--teal); color:#fff; box-shadow:0 10px 28px rgba(58,156,128,.35)}
+  .btn.violet{background:var(--violet); color:#fff; box-shadow:0 10px 28px rgba(91,75,224,.35)}
+  .btn.amber{background:var(--amber); color:var(--ink)}
+  .btn.ghost{background:transparent; border:2px solid var(--line); color:var(--text)}
+  .btn[aria-disabled="true"]{background:rgba(255,255,255,.07); color:var(--muted); box-shadow:none; pointer-events:none}
+  .note{font-size:12.5px; color:var(--muted); margin:12px 0 0}
+  .reel{margin-top:16px; display:grid; grid-template-columns:150px 1fr; gap:14px; align-items:center}
+  .reel video{width:150px; aspect-ratio:9/16; border-radius:14px; background:#000; display:block; object-fit:cover; border:1px solid var(--line)}
+  .reel p{margin:0; color:var(--muted); font-size:14.5px}
+  .reel strong{color:var(--text)}
+  /* lines */
+  .dinero .eyebrow{color:var(--teal)}
+  .dinero .card{border-color:rgba(58,156,128,.35)}
+  .mascotas .eyebrow{color:#9C90FF}
+  .pet-cover{width:120px; aspect-ratio:3/4; border-radius:10px; display:grid; place-items:center; text-align:center;
+             background:linear-gradient(160deg, #6B5CF0, var(--violet2)); box-shadow:0 14px 30px rgba(0,0,0,.45); padding:10px;
+             font-weight:800; font-size:13px; line-height:1.2; color:#fff}
+  .pet-cover b{display:block; font-size:34px; line-height:1; margin-bottom:6px}
+  .mascotas .card{border-color:rgba(91,75,224,.4)}
+  .calma .eyebrow{color:var(--amber)}
+  .calma .card{background:linear-gradient(180deg, rgba(46,74,98,.55), var(--card)); border-color:rgba(46,74,98,.9)}
+  .items{display:grid; gap:12px; margin-top:6px}
+  .item{display:grid; grid-template-columns:44px 1fr; gap:12px; padding:14px; border-radius:16px; background:rgba(0,0,0,.18); border:1px solid var(--line)}
+  .item .ic{font-size:30px; line-height:1}
+  .item h3{margin:0; font-size:17px}
+  .item p{margin:2px 0 0; color:var(--muted); font-size:14.5px}
+  .item .btn{margin-top:12px; padding:12px 16px; font-size:15px}
+  .tag{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; padding:3px 8px; border-radius:6px;
+       background:rgba(255,201,77,.16); color:var(--amber); margin-left:6px; vertical-align:2px}
+  .app .eyebrow{color:#7FD1A8}
+  footer{margin-top:44px; text-align:center; color:var(--muted); font-size:13px}
+  footer p{margin:6px 0}
+  @media (max-width:420px){
+    .product{grid-template-columns:96px 1fr; gap:14px}
+    .product img.cover,.pet-cover{width:96px}
+    .reel{grid-template-columns:120px 1fr}
+    .reel video{width:120px}
+    h2{font-size:21px}
+  }
+  @media (prefers-reduced-motion:reduce){ .btn{transition:none} .btn:hover{transform:none} }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 64 64"><path d="M32 2C33.8 24 40 30.2 62 32C40 33.8 33.8 40 32 62C30.2 40 24 33.8 2 32C24 30.2 30.2 24 32 2Z" fill="#D4A64A"/></symbol>
+</svg>
+<div class="wrap">
+
+  <header>
+    <span class="brand"><svg class="star" aria-hidden="true"><use href="#star"/></svg>CHEKO</span>
+    <h1>Orden y calma<br>para tu <em>vida diaria</em></h1>
+    <p class="lead">Herramientas simples, hechas en México, para ordenar tu dinero, cuidar a tu mascota y crear momentos de calma en casa.</p>
+    <p class="motto">Sin teoría infinita. Sin promesas mágicas.</p>
+    <nav class="chips" aria-label="Secciones">
+      <a href="#dinero">💚 Dinero</a>
+      <a href="#mascotas">💜 Mascotas</a>
+      <a href="#calma">🌧️ Calma</a>
+      <a href="#app">🥗 App gratis</a>
+    </nav>
+  </header>
+
+  <!-- ============ DINERO ============ -->
+  <section id="dinero" class="dinero">
+    <p class="eyebrow">Método Cheko · Dinero</p>
+    <div class="card">
+      <div class="product">
+        <img class="cover" src="img/orden-financiero-portada.jpg" width="600" height="799" alt="Portada del libro Orden Financiero en 30 Días, Método Cheko">
+        <div>
+          <h2>Orden Financiero en 30 Días</h2>
+          <p class="sub">Una acción al día para salir de deudas, construir tu colchón y dormir tranquilo.</p>
+        </div>
+      </div>
+      <ul class="list">
+        <li><span>🔍</span><span><b>Semana 1 · Diagnóstico:</b> ves tu dinero de frente, sin juicios.</span></li>
+        <li><span>✂️</span><span><b>Semana 2 · Limpieza y presupuesto:</b> cortas fugas y armas tu regla 50/30/20.</span></li>
+        <li><span>🛡️</span><span><b>Semana 3 · Deudas y colchón:</b> atacas tus deudas con orden y empiezas tu fondo de emergencia.</span></li>
+        <li><span>📈</span><span><b>Semana 4 · Automatizar y crecer:</b> ahorro automático y tu primera inversión segura.</span></li>
+      </ul>
+      <div class="meta"><span>10–30 min al día</span><span>No necesitas saber de finanzas</span><span>Sin apps de pago</span><span>Incluye plantilla</span></div>
+      <a class="btn teal" href="https://go.hotmart.com/Y106945878V?dp=1&amp;src=web" rel="noopener">¡Empieza hoy! →</a>
+      <div class="reel">
+        <video controls muted playsinline preload="none" poster="img/poster-cheko-pov.jpg">
+          <source src="../videos/metodo-cheko/5-pov-30-dias.mp4" type="video/mp4">
+        </video>
+        <p><strong>¿Cómo se ven 30 días de orden?</strong><br>10 minutos al día, una semana a la vez. Dale play al video.</p>
+      </div>
+      <p class="note">Educación financiera general. No es asesoría personalizada de inversión.</p>
+    </div>
+  </section>
+
+  <!-- ============ MASCOTAS ============ -->
+  <section id="mascotas" class="mascotas">
+    <p class="eyebrow">Vida Plena · Mascotas</p>
+    <div class="card">
+      <div class="product">
+        <div class="pet-cover" role="img" aria-label="Portada de 7 Días de Vida Plena"><span><b>🐾</b>7 DÍAS DE VIDA PLENA</span></div>
+        <div>
+          <h2>7 Días de Vida Plena</h2>
+          <p class="sub">Plan nutricional funcional para perros y gatos senior, simple y respaldado por ciencia veterinaria.</p>
+        </div>
+      </div>
+      <ul class="list">
+        <li><span>📋</span><span>Evaluación inicial y cálculo de su energía diaria, paso a paso.</span></li>
+        <li><span>🍲</span><span>Menús de 7 días con recetas caseras para perro y gato.</span></li>
+        <li><span>💊</span><span>Suplementos con evidencia: omega-3, antioxidantes y más.</span></li>
+        <li><span>✅</span><span>Checklist diario imprimible para monitorear su bienestar.</span></li>
+      </ul>
+      <a class="btn violet" href="https://go.hotmart.com/T103993822M?dp=1&amp;src=web" rel="noopener">Quiero su plan →</a>
+      <p class="note">No sustituye la consulta con tu veterinario.</p>
+    </div>
+  </section>
+
+  <!-- ============ CALMA ============ -->
+  <section id="calma" class="calma">
+    <p class="eyebrow">Noches Tranquilas · Calma</p>
+    <div class="card">
+      <h2>Tu rincón de calma en casa</h2>
+      <p class="sub">Lluvia real, una vela encendida y algo bonito que hacer con las manos.</p>
+      <div class="items">
+        <div class="item">
+          <div class="ic">🌧️</div>
+          <div>
+            <h3>Noches Tranquilas</h3>
+            <p>Lluvia real de ciudades de México para dormir, estudiar o relajarte.</p>
+            <a class="btn ghost" href="https://www.youtube.com/@nochestranquilas-s2y" rel="noopener">▶ Escuchar en YouTube</a>
+          </div>
+        </div>
+        <div class="item">
+          <div class="ic">🕯️</div>
+          <div>
+            <h3>Curso de velas y jabones artesanales <span class="tag">Afiliado</span></h3>
+            <p>Aprende desde cero, desde casa y a tu ritmo.</p>
+            <div class="reel">
+              <video controls muted playsinline preload="none" poster="img/poster-velas-juego.jpg">
+                <source src="../videos/velas-3-juego.mp4" type="video/mp4">
+              </video>
+              <p><strong>¿Helado o vela?</strong><br>Haz el juego y descúbrelo.</p>
+            </div>
+            <a class="btn amber" href="https://go.hotmart.com/W108716245C?src=web" rel="noopener sponsored">Ver el curso →</a>
+          </div>
+        </div>
+        <div class="item">
+          <div class="ic">🖍️</div>
+          <div>
+            <h3>Mis plumones para colorear y escribir</h3>
+            <p>Plumones Maped para lettering, diario y notas de estudio.</p>
+            <a class="btn ghost" aria-disabled="true">Ver en Amazon · muy pronto</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ APP ============ -->
+  <section id="app" class="app">
+    <p class="eyebrow">Herramienta gratis</p>
+    <div class="card">
+      <div class="item" style="background:transparent;border:0;padding:0">
+        <div class="ic">🥗</div>
+        <div>
+          <h3>Milpa</h3>
+          <p>Registra tus comidas, tu agua y tu movimiento, y organiza tu presupuesto de comida. Gratis y sin pedirte datos de salud.</p>
+        </div>
+      </div>
+      <a class="btn ghost" href="../">Abrir Milpa gratis →</a>
+      <p class="note">Milpa es una herramienta auxiliar, no un dispositivo médico.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p><svg class="star" aria-hidden="true" style="width:16px;height:16px;vertical-align:-2px"><use href="#star"/></svg> “El dinero ordenado compra tiempo. El tiempo ordenado compra libertad.”</p>
+    <p>Algunos enlaces son de afiliado: si compras con ellos recibo una comisión, sin costo extra para ti.</p>
+    <p>© 2026 Cheko · Hecho en México</p>
+  </footer>
+
+</div>
+</body>
+</html>
