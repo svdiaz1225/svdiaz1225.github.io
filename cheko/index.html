@@ -284,17 +284,27 @@
 
 </div>
 <script>
-/* Ruta personalizada: ?ruta=dinero|mascotas|calma|app pone esa sección primero
-   y marca las ventas en Hotmart con src=web_<ruta> para saber de dónde llegaron.
+/* Ruta personalizada:
+   ?ruta=dinero|mascotas|calma|app  pone esa sección primero.
+   ?canal=ig|tt|fb|yt|pin           indica de qué red llegó la visita.
+   Las ventas en Hotmart quedan marcadas como src=<canal>_web_<ruta> (por ejemplo
+   ig_web_dinero) para saber qué red y qué línea venden.
    No guarda nada ni envía datos a ningún servidor. */
 (function () {
   var ids = ["dinero", "mascotas", "calma", "app"];
-  var ruta = new URLSearchParams(location.search).get("ruta");
-  if (ruta && ids.indexOf(ruta) > -1) {
-    var first = document.getElementById("dinero"), sec = document.getElementById(ruta);
-    if (ruta !== "dinero") first.parentNode.insertBefore(sec, first);
+  var canales = ["ig", "tt", "fb", "yt", "pin"];
+  var q = new URLSearchParams(location.search);
+  var ruta = q.get("ruta"), canal = q.get("canal");
+  if (ids.indexOf(ruta) < 0) ruta = null;
+  if (canales.indexOf(canal) < 0) canal = null;
+  if (ruta && ruta !== "dinero") {
+    var first = document.getElementById("dinero");
+    first.parentNode.insertBefore(document.getElementById(ruta), first);
+  }
+  var tag = (canal ? canal + "_" : "") + "web" + (ruta ? "_" + ruta : "");
+  if (tag !== "web") {
     document.querySelectorAll('a[href*="go.hotmart.com"]').forEach(function (a) {
-      a.href = a.href.replace("src=web", "src=web_" + ruta);
+      a.href = a.href.replace("src=web", "src=" + tag);
     });
   }
   var links = {};
