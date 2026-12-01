@@ -93,7 +93,31 @@
   .app .eyebrow{color:#7FD1A8}
   footer{margin-top:44px; text-align:center; color:var(--muted); font-size:13px}
   footer p{margin:6px 0}
+  /* route (sticky step nav) */
+  .route{position:sticky; top:0; z-index:10; display:grid; grid-template-columns:repeat(4,1fr); gap:6px; margin:18px -16px 0; padding:10px 16px;
+         background:rgba(21,24,29,.86); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+  .route a{display:flex; align-items:center; justify-content:center; gap:7px; padding:9px 4px; border-radius:999px; text-decoration:none;
+           font-weight:800; font-size:13.5px; color:var(--muted); border:1px solid var(--line); background:var(--char2); white-space:nowrap}
+  .route a i{font-style:normal; display:inline-grid; place-items:center; width:20px; height:20px; border-radius:50%; font-size:11.5px;
+             background:rgba(255,255,255,.1); color:var(--text)}
+  .route a.on{color:var(--text); border-color:var(--gold)}
+  .route a.on i{background:var(--gold); color:var(--ink)}
+  .route a:focus-visible{outline:3px solid var(--gold); outline-offset:2px}
+  section{scroll-margin-top:72px}
+  /* bridges between steps */
+  .bridge{display:grid; grid-template-columns:40px 1fr 28px; align-items:center; gap:12px; margin:14px 0 0; padding:16px 18px; border-radius:18px;
+          border:1.5px dashed rgba(255,255,255,.2); text-decoration:none; color:var(--muted); font-size:14.5px; line-height:1.45}
+  .bridge b{display:block; color:var(--text); font-size:16.5px; margin-top:4px}
+  .bridge .bi{font-size:28px; text-align:center}
+  .bridge .ba{font-size:24px; font-weight:800; color:var(--gold); text-align:center}
+  .bridge:hover,.bridge:focus-visible{border-color:var(--gold); color:var(--text)}
+  .soft{display:block; margin-top:12px; font-size:14px; color:var(--muted); text-decoration:none; text-align:center; line-height:1.45}
+  .soft b{color:var(--text)}
+  .soft:hover b{text-decoration:underline}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
   @media (max-width:420px){
+    .route a{font-size:12.5px; gap:5px}
     .product{grid-template-columns:96px 1fr; gap:14px}
     .product img.cover,.pet-cover{width:96px}
     .reel{grid-template-columns:120px 1fr}
@@ -112,19 +136,20 @@
   <header>
     <span class="brand"><svg class="star" aria-hidden="true"><use href="#star"/></svg>CHEKO</span>
     <h1>Orden y calma<br>para tu <em>vida diaria</em></h1>
-    <p class="lead">Herramientas simples, hechas en México, para ordenar tu dinero, cuidar a tu mascota y crear momentos de calma en casa.</p>
+    <p class="lead">Una ruta simple hacia la tranquilidad: <b>ordena tu dinero</b>, <b>cuida a quien te acompaña</b> y <b>descansa tranquilo</b>. Herramientas hechas en México.</p>
     <p class="motto">Sin teoría infinita. Sin promesas mágicas.</p>
-    <nav class="chips" aria-label="Secciones">
-      <a href="#dinero">💚 Dinero</a>
-      <a href="#mascotas">💜 Mascotas</a>
-      <a href="#calma">🌧️ Calma</a>
-      <a href="#app">🥗 App gratis</a>
-    </nav>
   </header>
+
+  <nav class="route" aria-label="Tu ruta">
+    <a href="#dinero"><i>1</i>Dinero</a>
+    <a href="#mascotas"><i>2</i>Mascota</a>
+    <a href="#calma"><i>3</i>Descanso</a>
+    <a href="#app" class="free"><i>★</i>Gratis</a>
+  </nav>
 
   <!-- ============ DINERO ============ -->
   <section id="dinero" class="dinero">
-    <p class="eyebrow">Método Cheko · Dinero</p>
+    <p class="eyebrow">Paso 1 · Ordena tu dinero</p>
     <div class="card">
       <div class="product">
         <img class="cover" src="img/orden-financiero-portada.jpg" width="600" height="799" alt="Portada del libro Orden Financiero en 30 Días, Método Cheko">
@@ -147,13 +172,19 @@
         </video>
         <p><strong>¿Cómo se ven 30 días de orden?</strong><br>10 minutos al día, una semana a la vez. Dale play al video.</p>
       </div>
+      <a class="soft" href="#app">¿Todavía no? <b>Empieza gratis:</b> arma tu presupuesto de súper en Milpa, que es justo el Día 12 del método →</a>
       <p class="note">Educación financiera general. No es asesoría personalizada de inversión.</p>
     </div>
+    <a class="bridge" href="#mascotas">
+      <span class="bi">🐾</span>
+      <span>Con tu dinero en orden, cuidar a los tuyos deja de ser un estrés. ¿Tienes un perro o gato mayor?<b>Paso 2: Cuida a quien te acompaña</b></span>
+      <span class="ba">→</span>
+    </a>
   </section>
 
   <!-- ============ MASCOTAS ============ -->
   <section id="mascotas" class="mascotas">
-    <p class="eyebrow">Vida Plena · Mascotas</p>
+    <p class="eyebrow">Paso 2 · Cuida a quien te acompaña</p>
     <div class="card">
       <div class="product">
         <div class="pet-cover" role="img" aria-label="Portada de 7 Días de Vida Plena"><span><b>🐾</b>7 DÍAS DE VIDA PLENA</span></div>
@@ -169,16 +200,22 @@
         <li><span>✅</span><span>Checklist diario imprimible para monitorear su bienestar.</span></li>
       </ul>
       <a class="btn violet" href="https://go.hotmart.com/T103993822M?dp=1&amp;src=web" rel="noopener">Quiero su plan →</a>
+      <a class="soft" href="#dinero">Cuidar a una mascota mayor también es parte del presupuesto: <b>el Método Cheko te ayuda a apartar ese dinero</b> →</a>
       <p class="note">No sustituye la consulta con tu veterinario.</p>
     </div>
+    <a class="bridge" href="#calma">
+      <span class="bi">🌙</span>
+      <span>Ya cuidaste de todos. Ahora te toca a ti.<b>Paso 3: Descansa tranquilo</b></span>
+      <span class="ba">→</span>
+    </a>
   </section>
 
   <!-- ============ CALMA ============ -->
   <section id="calma" class="calma">
-    <p class="eyebrow">Noches Tranquilas · Calma</p>
+    <p class="eyebrow">Paso 3 · Descansa tranquilo</p>
     <div class="card">
-      <h2>Tu rincón de calma en casa</h2>
-      <p class="sub">Lluvia real, una vela encendida y algo bonito que hacer con las manos.</p>
+      <h2>Noches tranquilas, en casa</h2>
+      <p class="sub">Pon lluvia real, enciende una vela y haz algo bonito con las manos. Así se cierra un buen día.</p>
       <div class="items">
         <div class="item">
           <div class="ic">🌧️</div>
@@ -212,11 +249,16 @@
         </div>
       </div>
     </div>
+    <a class="bridge" href="#dinero">
+      <span class="bi">💚</span>
+      <span>¿Lo que te quita el sueño es el dinero? Las noches tranquilas empiezan con tus cuentas en orden.<b>Vuelve al Paso 1: Ordena tu dinero</b></span>
+      <span class="ba">↺</span>
+    </a>
   </section>
 
   <!-- ============ APP ============ -->
   <section id="app" class="app">
-    <p class="eyebrow">Herramienta gratis</p>
+    <p class="eyebrow">★ Para todos los días · Gratis</p>
     <div class="card">
       <div class="item" style="background:transparent;border:0;padding:0">
         <div class="ic">🥗</div>
@@ -225,6 +267,10 @@
           <p>Registra tus comidas, tu agua y tu movimiento, y organiza tu presupuesto de comida. Gratis y sin pedirte datos de salud.</p>
         </div>
       </div>
+      <ul class="list">
+        <li><span>💚</span><span>Acompaña al <b>Paso 1</b>: tu presupuesto y lista de súper son el Día 12 del Método Cheko.</span></li>
+        <li><span>🌙</span><span>Acompaña al <b>Paso 3</b>: comer bien, tomar agua y moverte también te ayuda a descansar.</span></li>
+      </ul>
       <a class="btn ghost" href="../">Abrir Milpa gratis →</a>
       <p class="note">Milpa es una herramienta auxiliar, no un dispositivo médico.</p>
     </div>
@@ -237,5 +283,31 @@
   </footer>
 
 </div>
+<script>
+/* Ruta personalizada: ?ruta=dinero|mascotas|calma|app pone esa sección primero
+   y marca las ventas en Hotmart con src=web_<ruta> para saber de dónde llegaron.
+   No guarda nada ni envía datos a ningún servidor. */
+(function () {
+  var ids = ["dinero", "mascotas", "calma", "app"];
+  var ruta = new URLSearchParams(location.search).get("ruta");
+  if (ruta && ids.indexOf(ruta) > -1) {
+    var first = document.getElementById("dinero"), sec = document.getElementById(ruta);
+    if (ruta !== "dinero") first.parentNode.insertBefore(sec, first);
+    document.querySelectorAll('a[href*="go.hotmart.com"]').forEach(function (a) {
+      a.href = a.href.replace("src=web", "src=web_" + ruta);
+    });
+  }
+  var links = {};
+  document.querySelectorAll(".route a").forEach(function (a) { links[a.getAttribute("href").slice(1)] = a; });
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) for (var k in links) links[k].classList.toggle("on", k === e.target.id);
+      });
+    }, { rootMargin: "-40% 0px -55% 0px" });
+    ids.forEach(function (i) { io.observe(document.getElementById(i)); });
+  }
+})();
+</script>
 </body>
 </html>
