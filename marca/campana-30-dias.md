@@ -504,6 +504,88 @@ Cada mascota es distinta: la constancia vence a la perfección.
 #perrosenior #gatosenior #nutricionanimal #mascotas #vidaplena
 ```
 
+## Línea de velas · Tanda 3 (propuesta: sábados a las 11:00)
+
+| # | Fecha | Hora | Redes | Pieza | Archivo | Texto |
+|---|---|---|---|---|---|---|
+| 33 | sáb 16-ene | 11:00 | IG, FB | Reel ¿Qué vela eres tú? | `videos/velas/5-que-vela-eres.mp4` | L5 |
+| 34 | sáb 23-ene | 11:00 | IG, FB | Reel Rincón de calma en 3 pasos | `videos/velas/7-rincon-de-calma.mp4` | L8 |
+| 35 | sáb 30-ene | 11:00 | IG, FB | Reel San Valentín: regala algo hecho por ti | `videos/velas/8-san-valentin.mp4` | L7 |
+| 36 | sáb 06-feb | 11:00 | IG, FB | Reel ¿Esto o esto? (3 rondas) | `videos/velas/6-esto-o-esto.mp4` | L6 |
+| 37 | sáb 13-feb | 11:00 | IG, FB | Reel ¿Dónde vender tus velas? | `videos/velas/9-donde-vender.mp4` | L9 |
+
+### L5 · ¿Qué vela eres tú?
+```
+Test rápido: ¿qué vela eres tú? 🕯️
+
+1 · Minimalista: formas limpias y elegantes
+2 · Natural: texturas y tonos cálidos 🐝
+3 · Divertida: detalles que sorprenden 🍨
+4 · Romántica: flores secas y aromas suaves 🌸
+
+Comenta tu número 👇 y etiqueta a alguien para que haga el test.
+🔗 Curso de velas y jabones en mi perfil (enlace de afiliado)
+
+#velasartesanales #velasdecorativas #test #manualidades #hechoamano
+```
+
+### L6 · ¿Esto o esto?
+```
+¿Esto o esto? 🎮 3 rondas:
+
+Ronda 1: ¿frasco o pilar?
+Ronda 2: ¿colores o flores?
+Ronda 3: ¿elegante o divertida?
+
+Comenta tus 3 respuestas (A-B-A, B-B-A…) 👇
+🔗 Aprende a hacer tus favoritas: link en mi perfil (enlace de afiliado)
+
+#velasartesanales #estooesto #velasdecorativas #manualidades #velas
+```
+
+### L7 · San Valentín
+```
+Este San Valentín, regala algo hecho por ti 💘
+
+🌸 Vela con flores secas
+🍓 Vela postre (¡parece de verdad!)
+💌 Vela en frasco con su nombre o una frase
+
+Más especial que algo comprado. ¿A quién se la regalarías? Etiquétalo 👇
+🔗 Aprende a tiempo: curso en mi perfil (enlace de afiliado)
+
+#sanvalentin #regaloshechosamano #velasartesanales #14defebrero #manualidades
+```
+
+### L8 · Rincón de calma en 3 pasos
+```
+Arma tu rincón de calma en 3 pasos 🌙
+
+1️⃣ Enciende una vela (mejor si la hiciste tú ✨)
+2️⃣ Pon lluvia de fondo: Noches Tranquilas en YouTube 🌧️
+3️⃣ Escribe o colorea para soltar el día 🖍️
+
+Así se cierra un buen día 💛 📌 Guárdalo para esta noche.
+🔗 Todo en el link de mi perfil (el curso de velas es enlace de afiliado)
+
+#rincondecalma #autocuidado #velasartesanales #lluviaparadormir #nochestranquilas
+```
+
+### L9 · ¿Dónde vender tus velas?
+```
+¿Quieres emprender con velas? 💰 4 lugares donde venderlas:
+
+1️⃣ Bazares y mercaditos: lleva muestras y tarjetas
+2️⃣ Redes sociales: buenas fotos y pedidos por mensaje
+3️⃣ Recuerdos para eventos: bodas, bautizos, baby showers
+4️⃣ Regalos de temporada: San Valentín, Día de las Madres, Navidad
+
+¿En cuál venderías tú? Comenta 1, 2, 3 o 4 👇
+🔗 Aprende a hacerlas: curso en mi perfil (enlace de afiliado)
+
+#emprendimiento #velasartesanales #emprendeencasa #negociodesdecasa #velas
+```
+
 ## Instrucciones para programar con Metricool (para Claude)
 1. Confirmar con Cheko que Metricool está conectado y qué redes tiene enlazadas (IG, FB, TT).
 2. Para cada fila del calendario con archivo disponible, crear una publicación programada con: fecha y hora (America/Mexico_City), redes, la URL pública completa del medio (base + archivo) y el texto indicado.
