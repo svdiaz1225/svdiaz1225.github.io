@@ -344,6 +344,81 @@ Al terminar la semana 1 ya sabes exactamente dónde estás 💚
 #reto30dias #finanzaspersonales #presupuesto #ahorro #metodocheko
 ```
 
+## Semana 5 (propuesta) · Tanda 2 del Método Cheko
+
+| # | Fecha | Hora | Redes | Pieza | Archivo | Texto |
+|---|---|---|---|---|---|---|
+| 23 | lun 04-ene | 19:00 | IG, FB | Reel ¿Mito? Buró de Crédito | `videos/metodo-cheko/6-mito-buro-de-credito.mp4` | B1 |
+| 24 | mar 05-ene | 19:00 | IG, FB | Reel Pago mínimo | `videos/metodo-cheko/7-pago-minimo.mp4` | B2 |
+| 25 | mié 06-ene | 19:00 | IG, FB | Reel ¿Ahorras lo que sobra o te pagas primero? | `videos/metodo-cheko/8-pagate-primero.mp4` | B3 |
+| 26 | jue 07-ene | 19:00 | IG, FB | Reel Fondo de emergencia | `videos/metodo-cheko/9-fondo-de-emergencia.mp4` | B4 |
+| 27 | sáb 09-ene | 11:00 | IG, FB | Reel Dinero en pareja | `videos/metodo-cheko/10-dinero-en-pareja.mp4` | B5 |
+
+### B1 · ¿Mito? Buró de Crédito
+```
+¿Mito o realidad? “Buró de Crédito es una lista negra.” 🤔
+Comenta A o B antes de ver la respuesta 👇
+
+Es MITO: Buró es tu historial. Tienes derecho a un reporte especial gratis cada 12 meses, y conocerlo te da poder para negociar y detectar fraudes.
+
+✦ Día 18 del Método Cheko · 🔗 Link en mi perfil
+
+#burodecredito #finanzaspersonales #deudas #credito #mexico
+```
+
+### B2 · Pago mínimo
+```
+Si solo pagas el MÍNIMO de tu tarjeta… 💳
+liquidarla puede tardar más de 10 años 😱
+
+El pago mínimo está diseñado para que la deuda dure. Cada peso extra va directo al capital: programa un pago extra este mes, aunque sean $200.
+
+📤 Compártelo con quien solo paga el mínimo.
+✦ Día 16 del Método Cheko · 🔗 Link en mi perfil
+
+#tarjetadecredito #pagominimo #deudas #finanzaspersonales #mexico
+```
+
+### B3 · ¿Ahorras lo que sobra o te pagas primero?
+```
+¿Cómo ahorras tú? Comenta A o B 👇
+A · Ahorro lo que sobra (spoiler: casi nunca sobra 🤷)
+B · Me pago primero
+
+B gana: lo que no ves, no lo gastas. Programa una transferencia automática el día después de tu quincena.
+
+✦ Día 22 del Método Cheko · 🔗 Link en mi perfil
+
+#ahorro #pagateprimero #quincena #finanzaspersonales #metodocheko
+```
+
+### B4 · Fondo de emergencia
+```
+¿Cuánto necesitas de fondo de emergencia? 🧯
+Gastos básicos de $10,000 × 3 meses = tu meta: $30,000.
+Ahorrando $1,500 al mes, lo logras en 20 meses. Lento pero inevitable 💪
+
+¿Y a ti cuántos meses te tomaría? Comenta 👇
+✦ Día 19 del Método Cheko · 🔗 Link en mi perfil
+
+#fondodeemergencia #ahorro #finanzaspersonales #presupuesto #mexico
+```
+
+### B5 · Dinero en pareja
+```
+POV: por fin hablan de dinero en pareja 💑
+3 acuerdos para no pelear:
+
+🧾 Quién paga qué
+🎈 Un monto libre para cada quien, sin rendir cuentas
+📅 Una cita de 10 minutos cada domingo
+
+📤 Envíaselo a tu pareja y platíquenlo esta semana.
+✦ Día 28 del Método Cheko · 🔗 Link en mi perfil
+
+#dineroenpareja #finanzasenpareja #finanzaspersonales #ahorro #mexico
+```
+
 ## Instrucciones para programar con Metricool (para Claude)
 1. Confirmar con Cheko que Metricool está conectado y qué redes tiene enlazadas (IG, FB, TT).
 2. Para cada fila del calendario con archivo disponible, crear una publicación programada con: fecha y hora (America/Mexico_City), redes, la URL pública completa del medio (base + archivo) y el texto indicado.
