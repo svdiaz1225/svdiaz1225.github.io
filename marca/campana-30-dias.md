@@ -419,6 +419,91 @@ POV: por fin hablan de dinero en pareja 💑
 #dineroenpareja #finanzasenpareja #finanzaspersonales #ahorro #mexico
 ```
 
+## Semana 6 (propuesta) · Tanda 2 de Vida Plena
+
+| # | Fecha | Hora | Redes | Pieza | Archivo | Texto |
+|---|---|---|---|---|---|---|
+| 28 | sáb 09-ene | 11:00 | IG, FB | Reel ¿Cuál NO le darías a tu perro? (reemplaza el borrador) | `videos/vida-plena/6-cual-no-le-darias.mp4` | V6 |
+| 29 | lun 11-ene | 19:00 | IG, FB | Reel ¿Está en su peso ideal? | `videos/vida-plena/8-peso-ideal.mp4` | V8 |
+| 30 | mar 12-ene | 19:00 | IG, FB | Reel 5 trucos para que tu gato tome agua | `videos/vida-plena/7-gato-tome-mas-agua.mp4` | V7 |
+| 31 | mié 13-ene | 19:00 | IG, FB | Reel ¿Casera o croquetas? | `videos/vida-plena/9-casera-o-croquetas.mp4` | V9 |
+| 32 | jue 14-ene | 19:00 | IG, FB | Reel Lo que puedes notar | `videos/vida-plena/10-lo-que-puedes-notar.mp4` | V10 |
+
+### V6 · ¿Cuál NO le darías a tu perro?
+```
+¿Cuál NO le darías a tu perro? 🐶 Comenta A, B o C antes de ver la respuesta 👇
+
+🎃 Calabaza cocida · 🧅 Cebolla · 🍗 Pollo cocido
+
+Respuesta: la cebolla 🚫 (y tampoco ajo, sal ni condimentos).
+Si cocinas para él: carne bien cocida, sin huesos, piel ni grasa, y verduras cocidas.
+
+📤 Compártelo con quien cocina para su peludo.
+🔗 7 Días de Vida Plena, en mi perfil
+
+#perros #comidacaseraparaperros #perrosenior #mascotas #alimentosprohibidos
+```
+
+### V7 · 5 trucos para que tu gato tome más agua
+```
+5 trucos para que tu gato tome más agua 💧
+
+1️⃣ Comida húmeda (75–80% agua; la seca, solo 10%)
+2️⃣ Agua en movimiento: muchos prefieren fuentes
+3️⃣ Varios bebederos en la casa
+4️⃣ Caldo sin sal en sus comidas
+5️⃣ Prueba agua tibia o fresca
+
+Meta: unos 50 ml por kilo al día. ¿Tu gato toma agua? Cuéntame 👇
+🔗 7 Días de Vida Plena, en mi perfil · No sustituye la consulta veterinaria.
+
+#gatos #gatosenior #hidratacion #michis #saludfelina
+```
+
+### V8 · ¿Está en su peso ideal?
+```
+¿Tu perro está en su peso ideal? ⚖️ Revísalo en 10 segundos:
+
+✅ Palpa sus costillas: se sienten fácil, pero no se ven
+✅ Míralo de lado: hay cintura detrás de las costillas
+✅ Míralo desde arriba: forma de reloj de arena
+
+En la escala de condición corporal del 1 al 9, el 5 es ideal.
+¿Cuántas pasó tu perro? Comenta 👇 · 📌 Guárdalo para revisarlo cada mes.
+🔗 7 Días de Vida Plena, en mi perfil
+
+#perros #perrosenior #pesoideal #saludanimal #mascotas
+```
+
+### V9 · ¿Casera o croquetas?
+```
+¿Comida casera o croquetas? 🤔 Comenta A o B 👇
+
+Respuesta: ¡las dos! 🙌 Se llama opción mixta.
+Ejemplo para un perro de 10 kg: ~80 g de alimento senior de calidad + ~80 g de recetas caseras.
+(Si come 100% casero, necesita un suplemento vitamínico-mineral veterinario.)
+
+📌 Guárdalo para su menú de la semana.
+🔗 7 Días de Vida Plena, en mi perfil · Consulta a tu veterinario.
+
+#perrosenior #comidacaseraparaperros #croquetas #mascotas #vidaplena
+```
+
+### V10 · Lo que puedes notar al mejorar su alimentación
+```
+Lo que puedes notar al mejorar la alimentación de tu peludo 🐾
+
+🗓️ 2 a 4 semanas: digestión adaptada, apetito estable
+🗓️ 4 a 8 semanas: pelaje con más brillo, mejor movilidad
+🗓️ 3 a 6 meses: condición corporal óptima y más energía
+
+Cada mascota es distinta: la constancia vence a la perfección.
+¿Cuántos años tiene tu peludo? Cuéntame 👇
+🔗 7 Días de Vida Plena, en mi perfil · Revisa sus avances con su veterinario.
+
+#perrosenior #gatosenior #nutricionanimal #mascotas #vidaplena
+```
+
 ## Instrucciones para programar con Metricool (para Claude)
 1. Confirmar con Cheko que Metricool está conectado y qué redes tiene enlazadas (IG, FB, TT).
 2. Para cada fila del calendario con archivo disponible, crear una publicación programada con: fecha y hora (America/Mexico_City), redes, la URL pública completa del medio (base + archivo) y el texto indicado.
