@@ -39,11 +39,11 @@ Base de las URLs: `https://svdiaz1225.github.io/`
 | 15 | lun 21-dic | 19:00 | IG, FB, TT | Reel POV 30 días | `videos/metodo-cheko/5-pov-30-dias.mp4` | C5 |
 | 16 | mar 22-dic | 19:00 | IG, FB, TT | Reel POV 7 días con Rocky | `videos/vida-plena/5-pov-7-dias-rocky.mp4` | V5 |
 | 17 | mié 23-dic | 19:00 | IG, FB, TT | Reel Velas y jabones (interactivo) | `videos/velas-jabones-interactivo.mp4` | L4 |
-| 18 | sáb 26-dic | 11:00 | IG, FB, TT | **NUEVO** Reel "Cuesta de enero: 3 acciones" | *(por crear)* | N1 |
-| 19 | lun 28-dic | 19:00 | IG, FB, TT | **NUEVO** Reel "Propósito 2027: ordena tu dinero" | *(por crear)* | N2 |
-| 20 | mar 29-dic | 19:00 | IG, FB, TT | **NUEVO** Reel Vida Plena "Propósito: cuidar mejor a tu peludo" | *(por crear)* | N3 |
-| 21 | mié 30-dic | 19:00 | IG, FB, TT | **NUEVO** Reel "Empieza el 1 de enero: Día 1" | *(por crear)* | N4 |
-| 22 | sáb 02-ene | 11:00 | IG, FB, TT | **NUEVO** Reel "Tu primera semana de orden" | *(por crear)* | N5 |
+| 18 | sáb 26-dic | 11:00 | IG, FB, TT | Reel Cuesta de enero: 3 acciones | `videos/ano-nuevo/n1-cuesta-de-enero.mp4` | N1 |
+| 19 | lun 28-dic | 19:00 | IG, FB, TT | Reel ¿Tu propósito 2027 es ahorrar? | `videos/ano-nuevo/n2-proposito-2027-ahorrar.mp4` | N2 |
+| 20 | mar 29-dic | 19:00 | IG, FB, TT | Reel Propósito 2027: cuidar mejor a mi peludo | `videos/ano-nuevo/n3-proposito-2027-mascota.mp4` | N3 |
+| 21 | mié 30-dic | 19:00 | IG, FB, TT | Reel El 1 de enero empieza tu Día 1 | `videos/ano-nuevo/n4-empieza-dia-1.mp4` | N4 |
+| 22 | sáb 02-ene | 11:00 | IG, FB, TT | Reel Tu primera semana de orden | `videos/ano-nuevo/n5-primera-semana.mp4` | N5 |
 
 **Semana por semana:** 1 · Lanzamiento (descubrimiento) → 2 · Valor (que te guarden) → 3 · Confianza (POV) → 4 · Venta (Año Nuevo).
 
@@ -276,8 +276,73 @@ Aprende desde casa, a tu ritmo, para regalar, decorar o emprender.
 #velasyjabones #jabonesartesanales #velasartesanales #emprendeencasa #manualidades
 ```
 
-### N1–N5 · Por crear (semana de Año Nuevo)
-Reels nuevos del Método Cheko y Vida Plena con el tema de propósitos y cuesta de enero. Se producen con el mismo motor y estilo; sus textos se agregan aquí cuando estén listos.
+### N1 · Cuesta de enero
+```
+La cuesta de enero empieza HOY 😬 3 acciones para llegar tranquilo:
+
+1️⃣ Cancela lo que no usas (streaming, apps, gimnasio)
+2️⃣ Ve al súper con lista: reduce el ticket entre 15% y 25%
+3️⃣ Arma tu colchón de $1,000 para que una emergencia no te regrese a la tarjeta
+
+📌 Guárdalo y compártelo con quien ya siente la cuesta.
+✦ Días 8, 12 y 13 del Método Cheko · 🔗 Link en mi perfil
+
+#cuestadeenero #ahorro #finanzaspersonales #presupuesto #mexico
+```
+
+### N2 · ¿Tu propósito 2027 es ahorrar?
+```
+¿Tu propósito 2027 es ahorrar? 🎯 ¿Cuántas veces lo has intentado?
+Comenta A, B o C, sin pena 😅👇
+
+No te faltan ganas: te falta un sistema.
+⏱️ 10 minutos al día · 👣 Una acción a la vez · 📅 Un domingo de revisión
+
+En el Día 29 del Método Cheko lo escribes en media página.
+🔗 Orden Financiero en 30 Días, en mi perfil
+
+#propositos2027 #ahorro #finanzaspersonales #añonuevo #metodocheko
+```
+
+### N3 · Propósito 2027: cuidar mejor a mi peludo
+```
+Propósito 2027: cuidar mejor a mi peludo 🐾 3 propósitos que sí se cumplen:
+
+1️⃣ Pésalo cada domingo (misma báscula, misma hora)
+2️⃣ Ajusta su comida a su edad: energía diaria y proteína de calidad
+3️⃣ Chequeo senior cada 6 meses con su veterinario
+
+¿Y tu propósito con tu peludo? Cuéntame 👇
+🔗 7 Días de Vida Plena, en mi perfil · No sustituye la consulta veterinaria.
+
+#perrosenior #gatosenior #propositos2027 #mascotas #vidaplena
+```
+
+### N4 · El 1 de enero empieza tu Día 1
+```
+El 1 de enero empieza tu Día 1 🗓️ ¿Te unes al reto de 30 días?
+
+Tu primera acción (10 minutos): junta todos tus números. Descarga los estados de cuenta de los últimos 2 meses. Hoy solo recolectas.
+Y mañana, Día 2: calcula tu ingreso real 👀
+
+Comenta DÍA 1 si empiezas conmigo 💚
+🔗 Orden Financiero en 30 Días, en mi perfil
+
+#reto30dias #añonuevo #finanzaspersonales #ahorro #metodocheko
+```
+
+### N5 · Tu primera semana de orden
+```
+Tu primera semana de orden en 7 acciones ✅
+
+Día 1 Junta tus números · Día 2 Ingreso real · Día 3 Gasto total · Día 4 Clasifica tus gastos · Día 5 Tus 3 fugas · Día 6 Lista tus deudas · Día 7 Tu foto financiera
+
+Al terminar la semana 1 ya sabes exactamente dónde estás 💚
+📌 Guárdalo y ve marcando cada día.
+🔗 El método completo, en mi perfil
+
+#reto30dias #finanzaspersonales #presupuesto #ahorro #metodocheko
+```
 
 ## Instrucciones para programar con Metricool (para Claude)
 1. Confirmar con Cheko que Metricool está conectado y qué redes tiene enlazadas (IG, FB, TT).
