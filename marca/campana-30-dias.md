@@ -1,0 +1,287 @@
+# Campaña "30 días de orden y calma" · @soy.cheko
+
+**Del lunes 7 de diciembre de 2026 al domingo 3 de enero de 2027** · Zona horaria: Ciudad de México (America/Mexico_City)
+
+## Idea de la campaña
+Diciembre y enero son la mejor época del año para tus productos:
+- **Aguinaldo** (se paga antes del 20 de diciembre) → "¿cómo repartirlo?" = regla 50/30/20 (Método Cheko).
+- **Regalos navideños hechos a mano** → curso de velas.
+- **Cuesta de enero y propósitos de Año Nuevo** → "Ordena tu dinero en 30 días" (semana 4, la de ventas).
+- **Vacaciones en casa** → Noches Tranquilas y la línea de calma.
+
+## Reglas
+- **Redes:** Instagram (Reels/carrusel), Facebook (Reels/publicación) y TikTok (video/modo foto) con @soy.cheko. **No** publicar los reels de dinero ni de mascotas en el canal Noches Tranquilas (es solo de lluvia).
+- **Horarios base:** lunes a viernes 19:00; sábado 11:00. Si Metricool sugiere una "mejor hora" distinta para la cuenta, usar la sugerida.
+- **24–25 y 31 de diciembre, 1 de enero:** sin publicación programada (solo historias si quieres).
+- **Después de publicar:** responder comentarios en la primera hora y fijar un comentario con el llamado a la acción.
+- **Enlace de la bio:** Instagram `https://svdiaz1225.github.io/cheko/?canal=ig` · TikTok `…?canal=tt` · Facebook `…?canal=fb`.
+
+## Calendario
+
+Base de las URLs: `https://svdiaz1225.github.io/`
+
+| # | Fecha | Hora | Redes | Pieza | Archivo(s) | Texto |
+|---|---|---|---|---|---|---|
+| 1 | lun 07-dic | 10:00 | IG, FB, TT | Carrusel "Herramientas gratis" | `marca/kit-cheko/13…16-fijada3-gratis-*.png` | F3 |
+| 2 | lun 07-dic | 13:00 | IG, FB, TT | Carrusel "Empieza aquí" (fijar) | `marca/kit-cheko/08…12-fijada2-empieza-aqui-*.png` | F2 |
+| 3 | lun 07-dic | 19:00 | IG, FB, TT | Carrusel "Quién es Cheko" (fijar) | `marca/kit-cheko/05…07-fijada1-quien-soy-*.png` | F1 |
+| 4 | mar 08-dic | 19:00 | IG, FB, TT | Reel ¿Qué deuda pagas primero? | `videos/metodo-cheko/3-que-deuda-pagas-primero.mp4` | C3 |
+| 5 | mié 09-dic | 19:00 | IG, FB, TT | Reel ¿Mito o realidad? | `videos/vida-plena/1-mito-o-realidad-proteina.mp4` | V1 |
+| 6 | jue 10-dic | 19:00 | IG, FB, TT | Reel Gastos hormiga | `videos/metodo-cheko/1-gastos-hormiga.mp4` | C1 |
+| 7 | vie 11-dic | 19:00 | IG, FB, TT | Reel ¿Perro o gato? | `videos/vida-plena/4-perro-o-gato-proteina.mp4` | V4 |
+| 8 | sáb 12-dic | 11:00 | IG, FB, TT | Reel ¿Helado o vela? | `videos/velas-3-juego.mp4` | L1 |
+| 9 | lun 14-dic | 19:00 | IG, FB, TT | Reel Regla 50/30/20 (aguinaldo) | `videos/metodo-cheko/4-regla-50-30-20.mp4` | C4 |
+| 10 | mar 15-dic | 19:00 | IG, FB, TT | Reel 5 señales de alarma | `videos/vida-plena/3-senales-de-alarma.mp4` | V3 |
+| 11 | mié 16-dic | 19:00 | IG, FB, TT | Reel La frase mágica | `videos/metodo-cheko/2-frase-magica.mp4` | C2 |
+| 12 | jue 17-dic | 19:00 | IG, FB, TT | Reel Calculadora de calorías | `videos/vida-plena/2-calculadora-calorias.mp4` | V2 |
+| 13 | vie 18-dic | 19:00 | IG, FB, TT | Reel TOP 3 velas (regalos) | `videos/velas-2-top3.mp4` | L2 |
+| 14 | sáb 19-dic | 11:00 | IG, FB, TT | Reel POV: haces tus velas (regalos) | `videos/velas-1-pov.mp4` | L3 |
+| 15 | lun 21-dic | 19:00 | IG, FB, TT | Reel POV 30 días | `videos/metodo-cheko/5-pov-30-dias.mp4` | C5 |
+| 16 | mar 22-dic | 19:00 | IG, FB, TT | Reel POV 7 días con Rocky | `videos/vida-plena/5-pov-7-dias-rocky.mp4` | V5 |
+| 17 | mié 23-dic | 19:00 | IG, FB, TT | Reel Velas y jabones (interactivo) | `videos/velas-jabones-interactivo.mp4` | L4 |
+| 18 | sáb 26-dic | 11:00 | IG, FB, TT | **NUEVO** Reel "Cuesta de enero: 3 acciones" | *(por crear)* | N1 |
+| 19 | lun 28-dic | 19:00 | IG, FB, TT | **NUEVO** Reel "Propósito 2027: ordena tu dinero" | *(por crear)* | N2 |
+| 20 | mar 29-dic | 19:00 | IG, FB, TT | **NUEVO** Reel Vida Plena "Propósito: cuidar mejor a tu peludo" | *(por crear)* | N3 |
+| 21 | mié 30-dic | 19:00 | IG, FB, TT | **NUEVO** Reel "Empieza el 1 de enero: Día 1" | *(por crear)* | N4 |
+| 22 | sáb 02-ene | 11:00 | IG, FB, TT | **NUEVO** Reel "Tu primera semana de orden" | *(por crear)* | N5 |
+
+**Semana por semana:** 1 · Lanzamiento (descubrimiento) → 2 · Valor (que te guarden) → 3 · Confianza (POV) → 4 · Venta (Año Nuevo).
+
+## Textos
+
+### F1 · Quién es Cheko
+```
+Hola, soy Cheko ✦
+
+Te ayudo a vivir con más orden y calma: en tu dinero, con tu mascota y en tu casa.
+Mi regla: sin teoría infinita y sin promesas mágicas. Solo pasos simples que puedes hacer hoy.
+
+Sígueme en @soy.cheko para tu dosis diaria de orden 💚 y cuéntame: ¿qué te gustaría ordenar primero?
+
+#finanzaspersonales #mascotas #bienestar #hechoenmexico #cheko
+```
+
+### F2 · Empieza aquí
+```
+EMPIEZA AQUÍ 👇 Tu ruta hacia la tranquilidad, en 3 pasos:
+
+1️⃣ Ordena tu dinero: Orden Financiero en 30 Días
+2️⃣ Cuida a quien te acompaña: 7 Días de Vida Plena
+3️⃣ Descansa tranquilo: Noches Tranquilas, velas y plumones
+
+Todo está en el link de mi perfil 👆 Guarda este post para volver cuando quieras 📌
+(El curso de velas es enlace de afiliado.)
+
+#metodocheko #vidaplena #nochestranquilas #ahorro #perrosenior
+```
+
+### F3 · Herramientas gratis
+```
+Herramientas GRATIS para tu orden y calma 🎁
+
+🥗 Milpa: registra comidas, agua y movimiento, y arma tu presupuesto de súper. Sin anuncios y tus datos se quedan en tu celular.
+🌧️ Noches Tranquilas: lluvia real de ciudades de México en YouTube.
+
+Ábrelas desde el link de mi perfil 👆 y compártelo con quien lo necesite 📤
+
+#herramientasgratis #presupuesto #lluviaparadormir #bienestar #mexico
+```
+
+### C1 · Gastos hormiga
+```
+¿Cuánto crees que se te va en gastos hormiga al mes? 🐜
+Comenta A, B o C antes de ver la respuesta 👇
+
+Café, apps, antojos… parecen poquito, pero suman. En el Día 4 del Método Cheko los clasificas y los miras de frente, sin culpa.
+
+✦ Orden Financiero en 30 Días: una acción al día para salir de deudas y dormir tranquilo.
+🔗 Link en mi perfil
+
+#finanzaspersonales #gastoshormiga #ahorro #dinero #mexico
+```
+
+### C2 · La frase mágica
+```
+Esta frase puede bajarte el recibo de internet o celular 📞
+Guárdala para tu próxima llamada 📌
+
+“Estoy considerando cambiarme de compañía.”
+El área de retención suele tener descuentos que no publica. Es el Día 9 de 30 del Método Cheko.
+
+✦ Una acción al día para ordenar tu dinero.
+🔗 Link en mi perfil
+
+#ahorro #finanzaspersonales #tipsdedinero #ahorrarenmexico #dinero
+```
+
+### C3 · ¿Qué deuda pagas primero?
+```
+¿Tú cuál pagarías primero? 💳 Comenta A o B 👇
+
+Spoiler: las dos respuestas son correctas.
+❄️ Bola de nieve: la más chica primero (ganas impulso)
+🏔️ Avalancha: la de mayor tasa primero (ahorras intereses)
+
+Lo eliges en el Día 15 del Método Cheko. ¿Eres bola de nieve o avalancha?
+🔗 Link en mi perfil
+
+#deudas #salirdedeudas #finanzaspersonales #tarjetadecredito #mexico
+```
+
+### C4 · Regla 50/30/20 (versión aguinaldo)
+```
+¿Ya sabes cómo vas a repartir tu aguinaldo? 💸 Haz la prueba con $10,000:
+
+50% necesidades · 30% gustos sin culpa · 20% ahorro y deudas.
+¿No te alcanza el 20%? Empieza con 5%. El hábito importa más que el monto.
+
+Guárdalo antes de que llegue el depósito 📌
+✦ Día 10 del Método Cheko · 🔗 Link en mi perfil
+
+#aguinaldo #regla503020 #presupuesto #ahorro #finanzaspersonales
+```
+
+### C5 · POV 30 días
+```
+POV: le das 10 minutos al día a tu dinero durante 30 días ⏱️
+
+Semana 1: diagnóstico 🔍
+Semana 2: limpieza y presupuesto ✂️
+Semana 3: deudas y colchón 🛡️
+Semana 4: automatizar y crecer 📈
+
+…y duermes tranquilo 😴 ¿Empiezas hoy? Comenta HOY 👇
+🔗 Orden Financiero en 30 Días, en mi perfil
+
+#retode30dias #finanzaspersonales #ahorro #metodocheko #mexico
+```
+
+### V1 · ¿Mito o realidad?
+```
+¿Mito o realidad? 🐶🐱 “A una mascota mayor hay que bajarle la proteína.”
+Comenta A o B antes de ver la respuesta 👇
+
+Es MITO: los seniors necesitan proteína de calidad para no perder masa muscular (salvo indicación de su veterinario).
+
+🐾 7 Días de Vida Plena: plan nutricional para perros y gatos senior.
+🔗 Link en mi perfil · No sustituye la consulta veterinaria.
+
+#perrosenior #gatosenior #nutricionanimal #mascotas #perrosmexico
+```
+
+### V2 · Calculadora de calorías
+```
+¿Cuántas calorías necesita tu perro senior? 🧮
+Ejemplo: perro de 10 kg → ~550 kcal al día.
+
+Así se calcula paso a paso en el Paso B del plan. Es un punto de partida: pésalo cada semana y ajusta.
+
+Guárdalo para calcular el de tu mascota 📌
+🔗 7 Días de Vida Plena, en mi perfil
+
+#perrosenior #alimentacionperros #nutricionanimal #perros #mascotas
+```
+
+### V3 · 5 señales de alarma
+```
+Si tu mascota senior tiene alguna de estas 5 señales, ve al veterinario HOY 🚨
+
+1. Vómito más de 2 veces en 24 h
+2. Letargo extremo o dificultad para levantarse
+3. Pierde más del 10% de su peso en 1–2 semanas
+4. Dificultad para respirar
+5. Sangrado o convulsiones
+
+📌 Guárdalo y compártelo con quien tenga un perrito o gatito mayor.
+
+#perrosenior #gatosenior #saludanimal #veterinario #mascotas
+```
+
+### V4 · ¿Perro o gato?
+```
+¿Quién necesita más proteína: tu perro o tu gato? 🐶🐱
+Comenta A o B 👇
+
+Respuesta: ¡el gato! Es carnívoro obligado y necesita mucha más proteína que un perro, además de taurina e hidratación.
+
+¿En tu casa hay perro, gato o los dos? Cuéntame 👇
+🔗 7 Días de Vida Plena, en mi perfil
+
+#gatos #perros #gatosenior #nutricionfelina #mascotas
+```
+
+### V5 · POV 7 días con Rocky
+```
+POV: le das a tu perro 7 días de vida plena 🐶
+Rocky, 10 kg, 11 años: un desayuno distinto cada día.
+
+✅ Su energía diaria calculada
+✅ Menús caseros listos
+✅ Suplementos con evidencia
+✅ Checklist de bienestar
+
+¿Cómo se llama tu peludo? Escríbelo aquí 👇
+🔗 Link en mi perfil · Plan orientativo, consulta a tu veterinario.
+
+#perrosenior #comidacaseraparaperros #mascotas #perrosfelices #vidaplena
+```
+
+### L1 · ¿Helado o vela?
+```
+¿Helado o vela? 🍨🕯️ Decide antes del 3… 2… 1…
+
+¿Adivinaste? Comenta SÍ o NO 👇
+Y rétale a alguien: mándale este video y a ver si lo adivina 😏
+
+🔗 Curso de velas y jabones artesanales en mi perfil (enlace de afiliado)
+
+#velasartesanales #velasdecorativas #manualidades #velas #hechoamano
+```
+
+### L2 · TOP 3 velas (versión regalos)
+```
+3 velas que puedes regalar esta Navidad 🎁 ¡Espera a ver la #1!
+
+#3 Velas de panal 🐝
+#2 Velas esculturales
+#1 Velas postre 🍨 (¡parecen de verdad!)
+
+¿Cuál regalarías tú? Comenta 1, 2 o 3 👇 y guarda la lista 📌
+🔗 Curso en mi perfil (enlace de afiliado)
+
+#regalosnavidenos #velasartesanales #regaloshechosamano #manualidades #velas
+```
+
+### L3 · POV: haces tus propias velas (versión regalos)
+```
+POV: este año regalas velas hechas por ti y todos te preguntan dónde las compraste 😍🎁
+
+Para tu hogar 🏠 · Para regalar 🎁 · O para emprender 💰
+
+¿Para qué las harías tú? Comenta hogar, regalo o negocio 👇
+🔗 Aprende desde cero: link en mi perfil (enlace de afiliado)
+
+#velasartesanales #regalosnavidenos #hechoamano #emprendimiento #velas
+```
+
+### L4 · Velas y jabones (interactivo)
+```
+¿Te imaginas crear tus propias velas y jabones? 🕯️🧼
+
+Del 1 al 8, ¿cuál te gustó más? Comenta su número 👇
+Aprende desde casa, a tu ritmo, para regalar, decorar o emprender.
+
+🔗 Curso online en mi perfil (enlace de afiliado)
+
+#velasyjabones #jabonesartesanales #velasartesanales #emprendeencasa #manualidades
+```
+
+### N1–N5 · Por crear (semana de Año Nuevo)
+Reels nuevos del Método Cheko y Vida Plena con el tema de propósitos y cuesta de enero. Se producen con el mismo motor y estilo; sus textos se agregan aquí cuando estén listos.
+
+## Instrucciones para programar con Metricool (para Claude)
+1. Confirmar con Cheko que Metricool está conectado y qué redes tiene enlazadas (IG, FB, TT).
+2. Para cada fila del calendario con archivo disponible, crear una publicación programada con: fecha y hora (America/Mexico_City), redes, la URL pública completa del medio (base + archivo) y el texto indicado.
+3. Carruseles: subir las imágenes en orden numérico.
+4. Antes de programar en bloque, mostrar a Cheko el resumen y pedir su confirmación.
+5. Filas "NUEVO": crearlas primero y después programarlas.
