@@ -130,6 +130,14 @@
     h2{font-size:21px}
   }
   @media (prefers-reduced-motion:reduce){ .btn{transition:none} .btn:hover{transform:none} }
+  .jan{display:grid; grid-template-columns:52px 1fr 24px; gap:14px; align-items:center; margin:18px 0 0; padding:16px 18px; border-radius:20px; text-decoration:none;
+       background:linear-gradient(135deg, rgba(14,107,87,.85), rgba(35,41,50,.95)); border:1.5px solid rgba(58,156,128,.7); box-shadow:0 12px 30px rgba(14,107,87,.3)}
+  .jan .ji{font-size:34px; text-align:center}
+  .jan small{display:block; color:var(--gold); font-weight:800; letter-spacing:.16em; font-size:11.5px; text-transform:uppercase}
+  .jan b{display:block; font-size:18px; line-height:1.25; margin:3px 0 2px}
+  .jan span.js{color:#CFE7DF; font-size:14px}
+  .jan .ja{font-size:26px; font-weight:800; color:var(--gold)}
+  .jan:hover,.jan:focus-visible{filter:brightness(1.08)}
 </style>
 </head>
 <body>
@@ -144,6 +152,12 @@
     <p class="lead">Una ruta simple hacia la tranquilidad: <b>ordena tu dinero</b>, <b>cuida a quien te acompaña</b> y <b>descansa tranquilo</b>. Herramientas hechas en México.</p>
     <p class="motto">Sin teoría infinita. Sin promesas mágicas.</p>
   </header>
+
+  <a class="jan metodo-link" href="metodo/">
+    <span class="ji">🗓️</span>
+    <span><small>Reto Cuesta de Enero</small><b>Ordena tu dinero en 30 días, una acción al día</b><span class="js">Empieza tu Día 1 con el Método Cheko · Un reel diario en @soy.cheko</span></span>
+    <span class="ja">→</span>
+  </a>
 
   <nav class="route" aria-label="Tu ruta">
     <a href="#dinero"><i>1</i>Dinero</a>
@@ -170,7 +184,7 @@
         <li><span>📈</span><span><b>Semana 4 · Automatizar y crecer:</b> ahorro automático y tu primera inversión segura.</span></li>
       </ul>
       <div class="meta"><span>10–30 min al día</span><span>No necesitas saber de finanzas</span><span>Sin apps de pago</span><span>Incluye plantilla</span></div>
-      <a class="btn teal" href="https://go.hotmart.com/Y106945878V?dp=1&amp;src=web" rel="noopener">¡Empieza hoy! →</a>
+      <a class="btn teal metodo-link" href="metodo/">Ver el método y el reto de enero →</a>
       <div class="reel">
         <video controls muted playsinline preload="none" poster="img/poster-cheko-pov.jpg">
           <source src="../videos/metodo-cheko/5-pov-30-dias.mp4" type="video/mp4">
@@ -318,6 +332,8 @@
       a.href = a.href.replace("src=web", "src=" + tag);
     });
   }
+  /* Los botones del Método llevan a la página de venta, conservando el canal */
+  if (canal) document.querySelectorAll("a.metodo-link").forEach(function (a) { a.href = "metodo/?canal=" + canal; });
   var links = {};
   document.querySelectorAll(".route a").forEach(function (a) { links[a.getAttribute("href").slice(1)] = a; });
   if ("IntersectionObserver" in window) {
