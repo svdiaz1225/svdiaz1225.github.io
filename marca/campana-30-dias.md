@@ -1,5 +1,7 @@
 # Campaña "30 días de orden y calma" · @soy.cheko
 
+> **Actualización 27 dic 2026:** desde el 27 de diciembre el calendario cambia al **Reto Cuesta de Enero** (un reel diario del Método Cheko a las 10:00). Ver [reto-enero-2027.md](reto-enero-2027.md). Lo de mascotas y velas de enero se movió a febrero.
+
 **Del lunes 7 de diciembre de 2026 al domingo 3 de enero de 2027** · Zona horaria: Ciudad de México (America/Mexico_City)
 
 ## Idea de la campaña
